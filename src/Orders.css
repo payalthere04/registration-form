@@ -1,0 +1,63 @@
+.orders-page {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+.orders-heading {
+  color: #2563eb !important;  /* Blue */
+  font-weight: bold;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: #1e293b;
+  color: white;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+}
+
+.pending {
+  color: orange;
+  font-weight: bold;
+}
+
+.cancel {
+  color: red;
+  font-weight: bold;
+}
+
+.orders-page {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.orders-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f1f5f9;
+  overflow-y: auto;
+}
+
+.orders-heading {
+  color: #2563eb;
+  margin-bottom: 20px;
+}

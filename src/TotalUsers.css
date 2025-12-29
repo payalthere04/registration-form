@@ -1,0 +1,65 @@
+.users-page {
+  padding: 30px;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+.total-users-heading {
+  color: #2563eb !important; /* Blue */
+  font-weight: bold;
+}
+
+  
+table {
+  width: 70%;
+  background: white;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 7px;
+  color: black;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: #1e293b;
+
+  color: yellow;
+}
+  
+.users-page {
+  display: flex;
+  flex-direction: column;
+  height: 70vh;
+  width: 100vw;
+}
+
+/* Sidebar reuse */
+/* .sidebar {
+  width: 240px;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+} */
+
+/* Main content */
+.users-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f1f5f9;
+  overflow-y: auto;
+}
+
+/* Heading */
+.total-users-heading {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+/* Table full width */
+table {
+  width: 70%;
+  background: white;
+}

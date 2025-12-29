@@ -1,0 +1,197 @@
+/* Welcome text color */
+.welcome-text {
+  color: #1d4ed8;   /* Blue */
+  margin-bottom: 20px;
+}
+
+/* Card base */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  width: 200px;
+  border-radius: 8px;
+
+  text-decoration: none;   /* removes link underline */
+  color: white !important; /* FIX for Link text color */
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Individual card colors */
+.users-card {
+  background-color: #16a34a !important;   /* Green */
+}
+
+.orders-card {
+  background-color: #f59e0b !important;   /* Orange */
+}
+
+.revenue-card {
+  background-color: #dc2626 !important;   /* Red */
+}
+
+/* Hover effect */
+.card:hover {
+  opacity: 0.9;
+}
+
+/* .dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+/* .sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+} */ 
+
+/* .sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  color: #38bdf8;
+}
+
+/* Main Content */
+/* .main-content {
+  flex: 1;
+  padding: 30px;
+  background-color: whitesmoke;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  color: gray;
+  padding: 20px;
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+} */ 
+/* Full screen layout */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 12px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  color: #38bdf8;
+}
+
+/* Main content area */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f1f5f9;
+  overflow-y: auto;
+}
+
+/* Welcome text */
+.welcome-text {
+  margin-bottom: 30px;
+}
+
+/* Cards layout */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 220px;
+  height: 120px;
+  border-radius: 10px;
+
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Individual card colors */
+.users-card {
+  background-color: #16a34a;
+}
+
+.orders-card {
+  background-color: #f59e0b;
+}
+
+.revenue-card {
+  background-color: #dc2626;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 180px;
+  }
+
+  .cards {
+    justify-content: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

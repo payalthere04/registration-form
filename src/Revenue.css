@@ -1,0 +1,52 @@
+
+.revenue-page {
+  width: 100vw;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+.revenue-heading {
+  color: #2563eb !important; /* Blue */
+  font-weight: bold;
+}
+
+/* Revenue cards */
+.revenue-cards {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 30px;
+} 
+
+.rev-card {
+  background: blue;
+  padding: 20px;
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.rev-card h3 {
+  margin-bottom: 10px;
+}
+
+/* Table */
+table {
+  width: 70%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: #1e293b;
+  color: white;
+}
+
+
+
+
